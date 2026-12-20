@@ -9,7 +9,7 @@
   var sessionPromise = null;
 
   ort.env.wasm.numThreads = 1;
-  ort.env.wasm.wasmPaths = 'vendor/';
+  ort.env.wasm.wasmPaths = new URL('vendor/', document.baseURI).href;
 
   function loadSession() {
     if (!sessionPromise) {
