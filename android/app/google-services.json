@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606779866543",
+    "project_id": "bones-project-c854b",
+    "storage_bucket": "bones-project-c854b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606779866543:android:42786e59d8cebfd2c6435a",
+        "android_client_info": {
+          "package_name": "com.example.bonees_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi9F6Jn5bXkmBP7Z3ru4BZ1UZDjhnS9e4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
