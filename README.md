@@ -45,3 +45,16 @@ flutter build apk --dart-define=DENTAL_API=http://10.0.2.2:8000
 ## Disclaimer
 
 AI-assisted preliminary result. Not a substitute for a dentist.
+
+## ملاحظة عن بناء الويب / Web build note
+
+`web/index.html` و`web/manifest.json` هما **المصدر** اللي بيستخدمه `flutter build web`، واللي على `gh-pages` هو **ناتج البناء**.
+أي تعديل يدوي في `web/` (عنوان، og tags، مَنيفست، صورة `web/og.jpg`) لازم يتبعه:
+
+```bash
+flutter build web --release --base-href /dentascan-ai/
+```
+
+ونشر الناتج على `gh-pages` — وإلا التعديل مش هيظهر على الموقع، أو يتمسح في أول بناء.
+
+`web/index.html` and `web/manifest.json` are the **source**; `gh-pages` holds the **build output**. Any manual edit under `web/` must be followed by a rebuild and redeploy, or it will not reach the live site and will be lost on the next build.
