@@ -1,11 +1,11 @@
 {
-  "name": "DentaScan AI",
-  "short_name": "DentaScan",
+  "name": "دنتاسكان — DentaScan AI",
+  "short_name": "دنتاسكان",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#0A1521",
   "theme_color": "#0A1521",
-  "description": "Oral disease detection from photos, running in the browser.",
+  "description": "دنتاسكان — تطبيق عربي بيقرا صورة الفم أو الأسنان ويقول الحالة المحتملة ونسبة الثقة والخطوة التالية على ٥ حالات شائعة، بالعربي والإنجليزي.",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
