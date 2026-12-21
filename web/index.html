@@ -4,15 +4,21 @@
   <base href="$FLUTTER_BASE_HREF">
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="DentaScan AI - oral disease detection, running fully in the browser.">
+  <meta name="description" content="دنتاسكان — تطبيق عربي بيقرا صورة الفم أو الأسنان ويقول الحالة المحتملة ونسبة الثقة والخطوة التالية على ٥ حالات شائعة، بالعربي والإنجليزي.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="DentaScan AI">
+  <meta name="apple-mobile-web-app-title" content="دنتاسكان">
   <meta name="theme-color" content="#0A1521">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png"/>
-  <title>DentaScan AI</title>
+  <title>دنتاسكان — فحص صحة الفم من صورة</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jasser7.github.io/dentascan-ai/">
+  <meta property="og:title" content="دنتاسكان — فحص صحة الفم من صورة">
+  <meta property="og:description" content="دنتاسكان — تطبيق عربي بيقرا صورة الفم أو الأسنان ويقول الحالة المحتملة ونسبة الثقة والخطوة التالية على ٥ حالات شائعة، بالعربي والإنجليزي.">
+  <meta property="og:image" content="https://jasser7.github.io/portfolio/assets/shots/shot-dentascan-d.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="manifest.json">
   <script src="vendor/ort.min.js"></script>
   <script src="inference.js?v=1"></script>
@@ -23,7 +29,7 @@
   </style>
 </head>
 <body>
-  <div id="boot">DentaScan AI…</div>
+  <div id="boot">دنتاسكان…</div>
   <input id="xray-input" type="file" accept="image/*" style="position:fixed;width:1px;height:1px;opacity:0;left:-10px;top:-10px" />
   <script>
     window.setXrayHandler = function (fn) { window.__xrayCb = fn; };
