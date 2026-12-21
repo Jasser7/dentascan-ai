@@ -21,7 +21,7 @@ class BoneScanApp extends StatelessWidget {
       valueListenable: gArabic,
       builder: (context, ar, _) {
         return MaterialApp(
-          title: ar ? 'بونزكان' : 'BoneScan AI',
+          title: ar ? 'دنتاسكان' : 'DentaScan AI',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.theme(),
           locale: Locale(ar ? 'ar' : 'en'),
